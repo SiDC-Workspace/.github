@@ -1,41 +1,45 @@
 # SiDC Workspace
 
-**SiAI Domain Corpus - GitHub Engineering Hub**
+**SiAI Data Center — GitHub Engineering Hub**
 
-> Drive = bo nao quan tri. GitHub = ban tay thuc thi.
+> Drive = bộ não quản trị. GitHub = bàn tay thực thi.
 
 ---
 
-## Ve SiDC Workspace
+## Về SiDC Workspace
 
-SiDC (SiAI Domain Corpus) la he thong da domain cua **Huynh Thanh Cong**,
-duoc quan tri theo **MGF v1.0** (Meta Governance Foundation).
+SiDC (SiAI Data Center) là hệ thống đa domain của **Mr.SiAI | CÔNG IN AI | HUỲNH THANH CÔNG**,
+được quản trị theo **MGF v1.1** (Meta Governance Foundation).
 
-GitHub Organization nay la noi luu tru toan bo source code, automation,
-va AI projects cua SiDC.
+GitHub Organization này là nơi lưu trữ toàn bộ source code, automation,
+và AI projects thuộc DEV_SiAI_Workspace trong SiDC.
 
 ---
 
 ## Repos
 
-| Repo | Vai tro | Visibility |
-|------|---------|-----------|
-| [sidc-registry](https://github.com/SiDC-Workspace/sidc-registry) | Registry trung tam - source of truth | Private |
-| [aut-codebase](https://github.com/SiDC-Workspace/aut-codebase) | AUT Control Tower codebase | Private |
-| [dev-buildlab](https://github.com/SiDC-Workspace/dev-buildlab) | AI Projects BuildLab | Private |
+| Repo | Zone | Vai trò | Visibility |
+|------|------|---------|------------|
+| [sidc-sys-registry](https://github.com/SiDC-Workspace/sidc-sys-registry) | Z-SYS | Registry trung tâm — source of truth | Private |
+| [sidc-aut-codebase](https://github.com/SiDC-Workspace/sidc-aut-codebase) | Z-AUT | AUT Control Tower codebase | Private |
+| [sidc-dev-buildlab](https://github.com/SiDC-Workspace/sidc-dev-buildlab) | Z-DEV | AI Projects BuildLab | Private |
 
 ---
 
-## Domains SiDC
+## Zones SiDC (MGF v1.1)
 
-| Domain | Vai tro |
-|--------|---------|
-| [AUT] Control_Tower | Hub dieu phoi AI Tool |
-| [BIZ] CHUYENIN.vn | Kinh doanh dich vu in an |
-| [BRAND] CONGINAI.vn | Brand AI ca nhan |
-| [SYS] SiAI_Governance_System | Luat, chuan, SOP toan he |
-| [DEV] SiAI_AI_BuildLab | AI projects development |
+| Zone | Folder | Vai trò |
+|------|--------|---------|
+| Z-AUT | AUT_SiAI_Control_Tower | Hub điều phối — AI Tool làm việc, log, build MGF |
+| Z-AI | AI_SiAI_Tool_Sandbox | Sandbox test/demo cho AI Tool |
+| Z-DEV | DEV_SiAI_Workspace | AI Agent, automation, GitHub repos |
+| Z-SYS | SYS_SiAI_Governance_System | Luật, chuẩn, SOP, registry toàn hệ |
+| Z-BIZ | BIZ_CHUYENIN.vn | Kinh doanh dịch vụ in ấn |
+| Z-BIZ | BIZ_CONGINAI.vn | Brand AI cá nhân, kinh doanh các dịch vụ, giải pháp về AI |
+| Z-BIZ | BRAND_HUYNHTHANHCONG.com | Thương hiệu cá nhân Huỳnh Thanh Công |
+| Z-BIZ | COM_PICKLEBALL_VINHOMES_GRAND_PARK_VGP | Cộng đồng Pickleball VGP |
+| Z-TEMP | TEMP_SiAI_Temporary_Staging | Vùng đệm tạm |
 
 ---
 
-*Governed by MGF v1.0 ACT_INT | Owner: Huynh Thanh Cong*
+*Governed by MGF v1.1 ACT_INT | Mr.SiAI - HUỲNH THANH CÔNG - CÔNG IN AI | 📱 0933.052.012 | HUYNHTHANHCONG.com*
